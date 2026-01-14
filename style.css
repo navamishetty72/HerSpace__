@@ -451,3 +451,58 @@ button:hover {
 .card h3 {
   margin-top: 0;
 }
+/* =========================
+   📱 MOBILE FRIENDLY FIXES
+========================= */
+@media (max-width: 600px) {
+
+  body {
+    font-size: 15px;
+  }
+
+  .app-container {
+    margin: 12px;
+    padding: 16px;
+    border-radius: 14px;
+  }
+
+  h1 {
+    font-size: 1.6rem;
+  }
+
+  p {
+    font-size: 0.95rem;
+  }
+
+  .nav {
+    flex-wrap: wrap;
+    gap: 8px;
+    justify-content: center;
+  }
+
+  .nav-link {
+    font-size: 0.9rem;
+  }
+
+  button {
+    font-size: 0.95rem;
+    padding: 12px;
+  }
+
+  textarea,
+  select {
+    font-size: 0.95rem;
+  }
+
+  /* Flower scale on mobile */
+  #flower {
+    transform: scale(0.9);
+  }
+}
+html, body {
+  max-width: 100%;
+  overflow-x: hidden;
+}
+button {
+  min-height: 44px;
+}
