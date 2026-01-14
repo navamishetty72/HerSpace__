@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>BloomBuddy 🌸</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+  <!-- Clouds -->
+  <div class="clouds-bg">
+    <div class="cloud cloud1"></div>
+    <div class="cloud cloud2"></div>
+    <div class="cloud cloud3"></div>
+  </div>
+
+  <div class="app-container">
+
+    <h1>BloomBuddy 🌸</h1>
+    <p>Your gentle daily companion</p>
+
+    <!-- NAV -->
+    <nav class="nav">
+      <a href="index.html" class="nav-link">Home</a>
+      <a href="games.html" class="nav-link active">Games</a>
+      <a href="mood.html" class="nav-link">Mood</a>
+      <a href="stress.html" class="nav-link">Stress</a>
+    </nav>
+
+    <!-- STREAK -->
+    <div class="card streak-card">
+      🔥 Streak: <span id="streak">0</span> days
+    </div>
+
+    <!-- 🌸 FLOWER (ONLY ONCE) -->
+    <div class="flower-zone">
+      <div id="flower" class="happy">
+        <div class="petals">
+  <span></span><span></span><span></span><span></span>
+  <span></span><span></span><span></span><span></span>
+</div>
+
+        <div class="face">
+          <div class="eyes">
+            <span></span>
+            <span></span>
+          </div>
+          <div class="mouth"></div>
+          <div class="cheeks">
+            <span></span>
+            <span></span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- 💬 Flower Mood Text -->
+<p id="flowerMood" style="margin-top: 10px; text-align:center;">
+  Your flower feels calm 🌿
+</p>
+
+    <div class="card actions-card">
+      <button id="waterBtn">💧 Water</button>
+      <button id="sunBtn">☀️ Sunlight</button>
+      <button id="kindBtn">💬 Kind words</button>
+    </div>
+
+  </div>
+
+  <script src="games.js"></script>
+</body>
+</html>

@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Stress Relief 🌿</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+  <!-- ☁️ Clouds -->
+  <div class="clouds-bg">
+    <div class="cloud cloud1"></div>
+    <div class="cloud cloud2"></div>
+    <div class="cloud cloud3"></div>
+  </div>
+
+  <div class="app-container">
+
+    <h1>Stress Relief 🌿</h1>
+    <p>Take a slow breath. You’re safe here.</p>
+
+    <!-- 🌐 Navigation -->
+    <nav class="nav">
+      <a href="./index.html" class="nav-link">Home</a>
+      <a href="./games.html" class="nav-link">Games</a>
+      <a href="./mood.html" class="nav-link">Mood</a>
+      <a href="./stress.html" class="nav-link active">Stress</a>
+    </nav>
+
+    <!-- 🌬️ BREATHING -->
+    <div class="card">
+      <h3>🌬️ Gentle Breathing</h3>
+      <div id="breathCircle">Inhale</div>
+      <p id="breathText">Breathe in slowly…</p>
+      <button id="breathBtn">Start breathing</button>
+    </div>
+
+    <!-- 🫧 GROUNDING -->
+    <div class="card">
+      <h3>🫧 Ground Me (5-4-3-2-1)</h3>
+      <p id="groundText">Name 5 things you can see.</p>
+      <button id="groundBtn">Next</button>
+    </div>
+
+    <!-- 📝 STRESS DUMP -->
+    <div class="card">
+      <h3>📝 Let it out</h3>
+      <textarea id="stressInput" placeholder="Write what’s weighing on you…"></textarea>
+      <button id="releaseBtn">Release</button>
+      <p id="releaseMsg"></p>
+    </div>
+
+  </div>
+
+  <script src="stress.js"></script>
+</body>
+</html>

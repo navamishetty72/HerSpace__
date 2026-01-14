@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>HerSpace+ 🌷</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+  <!-- ☁️ Clouds Background -->
+  <div class="clouds-bg">
+    <div class="cloud cloud1"></div>
+    <div class="cloud cloud2"></div>
+    <div class="cloud cloud3"></div>
+  </div>
+
+  <!-- 🌷 App Container -->
+  <div class="app-container">
+
+    <h1>HerSpace+ 🌷</h1>
+    <p>A safe anonymous space for women</p>
+
+    <!-- 🌐 Navigation -->
+    <nav class="nav">
+      <a href="./index.html" class="nav-link active"
+         onclick="window.location.href='./index.html'">Home</a>
+
+      <a href="./games.html" class="nav-link"
+         onclick="window.location.href='./games.html'">Games</a>
+
+      <a href="./mood.html" class="nav-link"
+         onclick="window.location.href='./mood.html'">Mood</a>
+
+      <a href="./stress.html" class="nav-link"
+         onclick="window.location.href='./stress.html'">Stress</a>
+    </nav>
+
+    <!-- 🌸 EMOTION BOX -->
+    <div class="card">
+
+      <h3 style="text-align:center;">How are you feeling right now?</h3>
+
+      <select id="emotion">
+        <option value="">Select your emotion</option>
+        <option value="Overwhelmed">Overwhelmed</option>
+        <option value="Lonely">Lonely</option>
+        <option value="Angry">Angry</option>
+        <option value="Hopeful">Hopeful</option>
+        <option value="Calm">Calm</option>
+      </select>
+
+      <textarea
+        id="message"
+        placeholder="You can share your thoughts here… (optional)"
+      ></textarea>
+
+      <button id="postBtn">Share anonymously</button>
+
+    </div>
+
+    <!-- 🧾 POSTS -->
+    <div id="posts"></div>
+
+  </div>
+
+  <!-- 🔌 Firebase + Logic -->
+  <script type="module" src="script.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Mood Analytics – HerSpace+</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+  <div class="clouds-bg">
+    <div class="cloud cloud1"></div>
+    <div class="cloud cloud2"></div>
+    <div class="cloud cloud3"></div>
+  </div>
+
+  <div class="app-container">
+
+    <h1>Your Mood 🌙</h1>
+    <p>Your emotional patterns from the past week</p>
+
+    <!-- NAV -->
+    <nav class="nav">
+      <a href="index.html" class="nav-link">Home</a>
+      <a href="games.html" class="nav-link">Games</a>
+      <a href="mood.html" class="nav-link active">Mood</a>
+      <a href="stress.html" class="nav-link">Stress</a>
+    </nav>
+
+    <div class="card">
+      <h3>Most Common Emotion</h3>
+      <p id="topMood">Loading...</p>
+    </div>
+
+    <div class="card">
+      <h3>Emotion Breakdown</h3>
+      <ul id="moodList"></ul>
+    </div>
+
+    <div class="card">
+      <h3>Weekly Reflection ✨</h3>
+      <p id="aiSummary">Analyzing your week...</p>
+    </div>
+
+  </div>
+
+  <script type="module" src="analytics.js"></script>
+</body>
+</html>
