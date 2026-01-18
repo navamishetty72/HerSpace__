@@ -2,7 +2,7 @@ import { initializeApp } from "https://www.gstatic.com/firebasejs/9.22.0/firebas
 import { getDatabase, ref, onValue } from "https://www.gstatic.com/firebasejs/9.22.0/firebase-database.js";
 
 const firebaseConfig = {
-  apiKey: "AIzaSyALKSjoollMHkehHuETcJA-sJcjBSohaqQ",
+  apiKey: "YOUR_API_KEY_HERE",
   authDomain: "herspace-bf93d.firebaseapp.com",
   projectId: "herspace-bf93d",
   storageBucket: "herspace-bf93d.firebasestorage.app",
